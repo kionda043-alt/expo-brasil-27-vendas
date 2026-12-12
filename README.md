@@ -1,17 +1,23 @@
 # ExpoCannabis Brasil 2027 · Venda de espaços (DEMO)
 
-Demo para mostrar à ExpoCannabis Brasil como vender os estandes, oficinas e eventos da 5ª edição (2027) com o mesmo app de 2026. Proposta da Kionda. Todos os preços são fictícios.
+Demo para mostrar à ExpoCannabis Brasil como vender os estandes, oficinas, eventos e pontos de alimentação da edição 2027. Proposta da Kionda. Empresas, valores e pagamentos são fictícios.
 
-- App público: https://kionda043-alt.github.io/expo-brasil-27-vendas/
-- Painel da expo: https://kionda043-alt.github.io/expo-brasil-27-vendas/#admin
+- Site de vendas: https://kionda043-alt.github.io/expo-brasil-27-vendas/
+- Painel da expo: https://kionda043-alt.github.io/expo-brasil-27-vendas/admin.html
 
-## O que tem
-- Mapa oficial de 2026 (332 estandes) com cada estande em verde (livre), amarelo (reservado) ou cinza (vendido). Ao tocar: m², preço por m² e total.
-- Oficinas, eventos/patrocínios e pontos de alimentação, cada um com preço e status.
-- Reservar: o cliente deixa os dados e o espaço fica reservado.
-- Pagar online: pagamento simulado, não cobra nada e não pede cartão.
-- Painel: reservas, status dos estandes, preço por m² de cada setor, preço e status de oficinas e eventos, e reiniciar a demo. As mudanças aparecem ao vivo em todas as telas.
-- Idiomas: português, espanhol e inglês. Funciona em pé e deitado (TV 16:9).
+## Site de vendas
+- Mapa oficial com 332 estandes: verde (livre), amarelo (reservado) e cinza (vendido). Zoom, filtro por setor, só livres e busca.
+- Ficha de cada estande com m², preço por m² e total.
+- Reservar (o cliente deixa os dados), pagar online (simulado, não cobra nada) e lista de espera para espaços ocupados.
+- Preços por setor, oficinas, eventos e patrocínios, alimentação.
+- Português, espanhol e inglês. Funciona no computador, no celular e na TV.
+
+## Painel da expo
+- Resumo: vendido, recebido, a receber e vencido, ocupação, vendas e recebimentos por semana, vendas por setor e por tipo de espaço, próximos vencimentos.
+- Vendas: contratos, reservas e lista de espera, com filtros, ficha da venda, registro de pagamento, cancelamento.
+- Cobranças: contas a receber, recebimentos com número de recibo.
+- Clientes, espaços (status) e preços (R$/m² por setor e preço de cada oferta).
+- Exportação para Excel e botão para reiniciar a demo.
 
 ## Dados
-Supabase (tabelas com prefixo `expo_br27_`). O público só lê a disponibilidade; reservas e pagamentos entram por funções e só o painel lê os dados dos clientes. Não usa nada das tabelas do app de 2026.
+Supabase, tabelas com prefixo `expo_br27_`. O público só lê a disponibilidade; reservas e pagamentos entram por funções, e só o painel lê os dados dos clientes.

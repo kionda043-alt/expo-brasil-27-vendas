@@ -1,1 +1,58 @@
-<!doctype html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Admin · Expo Cannabis Brasil</title><meta http-equiv="refresh" content="0; url=index.html#admin"></head><body style="background:#00432C;color:#fff;font-family:sans-serif"><a href="index.html#admin" style="color:#C6F032">Abrir admin</a><script>location.replace('index.html#admin')</script></body></html>
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Painel de vendas · ExpoCannabis Brasil 2027</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#00432C">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="logincard" id="loginForm">
+    <img src="assets/img/logo.webp" alt="ExpoCannabis Brasil" width="900" height="890">
+    <h1 id="lgTitle"></h1>
+    <p id="lgSub" class="muted"></p>
+    <label><span id="lgUser"></span><input class="inp" name="u" autocomplete="username" required></label>
+    <label><span id="lgPass"></span><input class="inp" name="p" type="password" autocomplete="current-password" required></label>
+    <p class="err" id="lgErr" hidden></p>
+    <button class="btn btn-primary btn-block" type="submit" id="lgBtn"></button>
+    <select id="lgLang" class="inp langmini" aria-label="Idioma"></select>
+    <a href="index.html" class="back" id="lgBack"></a>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <aside class="sidebar">
+    <div class="sbrand"><img src="assets/img/xmark.webp" alt="" width="36" height="36"><div><b>ExpoCannabis Brasil</b><small id="sbSub"></small></div></div>
+    <nav id="sideNav" class="snav"></nav>
+    <div class="sfoot"><span class="livedot" id="liveDot"></span><span id="liveTx"></span></div>
+  </aside>
+  <div class="main">
+    <header class="bar">
+      <h1 id="pageTitle"></h1>
+      <div class="baract">
+        <select id="lang" class="inp sel-sm" aria-label="Idioma"></select>
+        <a href="index.html" target="_blank" rel="noopener" class="btn btn-ghost btn-sm hide-sm" id="openSite"></a>
+        <button type="button" class="btn btn-ghost btn-sm" id="logout"></button>
+      </div>
+    </header>
+    <div class="content" id="content"></div>
+  </div>
+  <nav class="tabbar" id="tabBar"></nav>
+</div>
+
+<div class="modal" id="modal" hidden><div class="dialog" role="dialog" aria-modal="true" id="dialog"></div></div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="js/data.js"></script>
+<script src="js/seed.js"></script>
+<script src="assets/js/supabase.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
