@@ -1,0 +1,33 @@
+{
+  "name": "Expo Cannabis Brasil 2027 · Vendas",
+  "short_name": "Expo BR Vendas",
+  "description": "ExpoCannabis Brasil 2027 · demo de venda de estandes, oficinas e eventos (DEMO).",
+  "lang": "pt",
+  "start_url": "./",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#00432C",
+  "theme_color": "#00432C",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
